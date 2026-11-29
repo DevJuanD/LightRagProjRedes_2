@@ -1,0 +1,146 @@
+{
+  "Batumax<SEP>Cenoura": {
+    "chunk_ids": [
+      "doc-18d3a81f0173527e8ebe051e7ea93a24-chunk-001"
+    ],
+    "count": 1,
+    "create_time": 1795907278,
+    "update_time": 1795907278,
+    "_id": "Batumax<SEP>Cenoura"
+  },
+  "Azeite<SEP>Batumax": {
+    "chunk_ids": [
+      "doc-18d3a81f0173527e8ebe051e7ea93a24-chunk-001"
+    ],
+    "count": 1,
+    "create_time": 1795907278,
+    "update_time": 1795907278,
+    "_id": "Azeite<SEP>Batumax"
+  },
+  "Açúcar<SEP>Batumax": {
+    "chunk_ids": [
+      "doc-18d3a81f0173527e8ebe051e7ea93a24-chunk-001"
+    ],
+    "count": 1,
+    "create_time": 1795907278,
+    "update_time": 1795907278,
+    "_id": "Açúcar<SEP>Batumax"
+  },
+  "Batumax<SEP>Ovos": {
+    "chunk_ids": [
+      "doc-18d3a81f0173527e8ebe051e7ea93a24-chunk-001"
+    ],
+    "count": 1,
+    "create_time": 1795907278,
+    "update_time": 1795907278,
+    "_id": "Batumax<SEP>Ovos"
+  },
+  "Batumax<SEP>Óleo": {
+    "chunk_ids": [
+      "doc-18d3a81f0173527e8ebe051e7ea93a24-chunk-001"
+    ],
+    "count": 1,
+    "create_time": 1795907278,
+    "update_time": 1795907278,
+    "_id": "Batumax<SEP>Óleo"
+  },
+  "Batumax<SEP>Sal": {
+    "chunk_ids": [
+      "doc-18d3a81f0173527e8ebe051e7ea93a24-chunk-001"
+    ],
+    "count": 1,
+    "create_time": 1795907278,
+    "update_time": 1795907278,
+    "_id": "Batumax<SEP>Sal"
+  },
+  "Batumax<SEP>Farinha de Trigo": {
+    "chunk_ids": [
+      "doc-18d3a81f0173527e8ebe051e7ea93a24-chunk-001"
+    ],
+    "count": 1,
+    "create_time": 1795907278,
+    "update_time": 1795907278,
+    "_id": "Batumax<SEP>Farinha de Trigo"
+  },
+  "Batumax<SEP>Fermento químico": {
+    "chunk_ids": [
+      "doc-18d3a81f0173527e8ebe051e7ea93a24-chunk-001"
+    ],
+    "count": 1,
+    "create_time": 1795907278,
+    "update_time": 1795907278,
+    "_id": "Batumax<SEP>Fermento químico"
+  },
+  "Batumax<SEP>Forma": {
+    "chunk_ids": [
+      "doc-18d3a81f0173527e8ebe051e7ea93a24-chunk-001"
+    ],
+    "count": 1,
+    "create_time": 1795907278,
+    "update_time": 1795907278,
+    "_id": "Batumax<SEP>Forma"
+  },
+  "Brigadeiro<SEP>Cenoura": {
+    "chunk_ids": [
+      "doc-18d3a81f0173527e8ebe051e7ea93a24-chunk-001"
+    ],
+    "count": 1,
+    "create_time": 1795907278,
+    "update_time": 1795907278,
+    "_id": "Brigadeiro<SEP>Cenoura"
+  },
+  "Batumax<SEP>Doces e Sobremesas": {
+    "chunk_ids": [
+      "doc-18d3a81f0173527e8ebe051e7ea93a24-chunk-001"
+    ],
+    "count": 1,
+    "create_time": 1795907278,
+    "update_time": 1795907278,
+    "_id": "Batumax<SEP>Doces e Sobremesas"
+  },
+  "Bolos<SEP>Cenoura": {
+    "chunk_ids": [
+      "doc-18d3a81f0173527e8ebe051e7ea93a24-chunk-001"
+    ],
+    "count": 1,
+    "create_time": 1795907278,
+    "update_time": 1795907278,
+    "_id": "Bolos<SEP>Cenoura"
+  },
+  "Batumax<SEP>Bolos": {
+    "chunk_ids": [
+      "doc-18d3a81f0173527e8ebe051e7ea93a24-chunk-001"
+    ],
+    "count": 1,
+    "create_time": 1795907278,
+    "update_time": 1795907278,
+    "_id": "Batumax<SEP>Bolos"
+  },
+  "Bolos<SEP>Mousse de maracujá": {
+    "chunk_ids": [
+      "doc-18d3a81f0173527e8ebe051e7ea93a24-chunk-002"
+    ],
+    "count": 1,
+    "create_time": 1795907278,
+    "update_time": 1795907278,
+    "_id": "Bolos<SEP>Mousse de maracujá"
+  },
+  "Mousse de maracujá<SEP>Sobremesas": {
+    "chunk_ids": [
+      "doc-18d3a81f0173527e8ebe051e7ea93a24-chunk-002"
+    ],
+    "count": 1,
+    "create_time": 1795907278,
+    "update_time": 1795907278,
+    "_id": "Mousse de maracujá<SEP>Sobremesas"
+  },
+  "Bolos<SEP>Sobremesas": {
+    "chunk_ids": [
+      "doc-18d3a81f0173527e8ebe051e7ea93a24-chunk-002"
+    ],
+    "count": 1,
+    "create_time": 1795907278,
+    "update_time": 1795907278,
+    "_id": "Bolos<SEP>Sobremesas"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "doc-18d3a81f0173527e8ebe051e7ea93a24": {
+    "entity_names": [
+      "Azeite",
+      "Açúcar",
+      "Batumax",
+      "Bolo de cenoura",
+      "Bolos",
+      "Brigadeiro",
+      "Cenoura",
+      "Chocolate em pó",
+      "Creme de leite",
+      "Doces e Sobremesas",
+      "Farinha de Trigo",
+      "Fermento químico",
+      "Forma",
+      "Granulado",
+      "Leite condensado",
+      "Manteiga",
+      "Mousse de maracujá",
+      "Ovos",
+      "RECEITA 02",
+      "RECEITA 17",
+      "Sal",
+      "Sobremesas",
+      "Suco concentrado de maracujá sem açúcar",
+      "liquidificador",
+      "Óleo"
+    ],
+    "count": 25,
+    "create_time": 1795907278,
+    "update_time": 1795907278,
+    "_id": "doc-18d3a81f0173527e8ebe051e7ea93a24"
+  }
+}

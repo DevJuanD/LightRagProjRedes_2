@@ -1,0 +1,229 @@
+{
+  "RECEITA 02": {
+    "chunk_ids": [
+      "doc-18d3a81f0173527e8ebe051e7ea93a24-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1795907278,
+    "update_time": 1795907278,
+    "_id": "RECEITA 02"
+  },
+  "RECEITA 17": {
+    "chunk_ids": [
+      "doc-18d3a81f0173527e8ebe051e7ea93a24-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1795907278,
+    "update_time": 1795907278,
+    "_id": "RECEITA 17"
+  },
+  "Batumax": {
+    "chunk_ids": [
+      "doc-18d3a81f0173527e8ebe051e7ea93a24-chunk-001"
+    ],
+    "count": 1,
+    "create_time": 1795907278,
+    "update_time": 1795907278,
+    "_id": "Batumax"
+  },
+  "Cenoura": {
+    "chunk_ids": [
+      "doc-18d3a81f0173527e8ebe051e7ea93a24-chunk-001"
+    ],
+    "count": 1,
+    "create_time": 1795907278,
+    "update_time": 1795907278,
+    "_id": "Cenoura"
+  },
+  "Azeite": {
+    "chunk_ids": [
+      "doc-18d3a81f0173527e8ebe051e7ea93a24-chunk-001"
+    ],
+    "count": 1,
+    "create_time": 1795907278,
+    "update_time": 1795907278,
+    "_id": "Azeite"
+  },
+  "Açúcar": {
+    "chunk_ids": [
+      "doc-18d3a81f0173527e8ebe051e7ea93a24-chunk-001"
+    ],
+    "count": 1,
+    "create_time": 1795907278,
+    "update_time": 1795907278,
+    "_id": "Açúcar"
+  },
+  "Bolo de cenoura": {
+    "chunk_ids": [
+      "doc-18d3a81f0173527e8ebe051e7ea93a24-chunk-001"
+    ],
+    "count": 1,
+    "create_time": 1795907278,
+    "update_time": 1795907278,
+    "_id": "Bolo de cenoura"
+  },
+  "Bolos": {
+    "chunk_ids": [
+      "doc-18d3a81f0173527e8ebe051e7ea93a24-chunk-001",
+      "doc-18d3a81f0173527e8ebe051e7ea93a24-chunk-002"
+    ],
+    "count": 2,
+    "create_time": 1795907278,
+    "update_time": 1795907278,
+    "_id": "Bolos"
+  },
+  "Doces e Sobremesas": {
+    "chunk_ids": [
+      "doc-18d3a81f0173527e8ebe051e7ea93a24-chunk-001"
+    ],
+    "count": 1,
+    "create_time": 1795907278,
+    "update_time": 1795907278,
+    "_id": "Doces e Sobremesas"
+  },
+  "Ovos": {
+    "chunk_ids": [
+      "doc-18d3a81f0173527e8ebe051e7ea93a24-chunk-001"
+    ],
+    "count": 1,
+    "create_time": 1795907278,
+    "update_time": 1795907278,
+    "_id": "Ovos"
+  },
+  "Óleo": {
+    "chunk_ids": [
+      "doc-18d3a81f0173527e8ebe051e7ea93a24-chunk-001"
+    ],
+    "count": 1,
+    "create_time": 1795907278,
+    "update_time": 1795907278,
+    "_id": "Óleo"
+  },
+  "Sal": {
+    "chunk_ids": [
+      "doc-18d3a81f0173527e8ebe051e7ea93a24-chunk-001"
+    ],
+    "count": 1,
+    "create_time": 1795907278,
+    "update_time": 1795907278,
+    "_id": "Sal"
+  },
+  "Farinha de Trigo": {
+    "chunk_ids": [
+      "doc-18d3a81f0173527e8ebe051e7ea93a24-chunk-001"
+    ],
+    "count": 1,
+    "create_time": 1795907278,
+    "update_time": 1795907278,
+    "_id": "Farinha de Trigo"
+  },
+  "Fermento químico": {
+    "chunk_ids": [
+      "doc-18d3a81f0173527e8ebe051e7ea93a24-chunk-001"
+    ],
+    "count": 1,
+    "create_time": 1795907278,
+    "update_time": 1795907278,
+    "_id": "Fermento químico"
+  },
+  "Forma": {
+    "chunk_ids": [
+      "doc-18d3a81f0173527e8ebe051e7ea93a24-chunk-001"
+    ],
+    "count": 1,
+    "create_time": 1795907278,
+    "update_time": 1795907278,
+    "_id": "Forma"
+  },
+  "Brigadeiro": {
+    "chunk_ids": [
+      "doc-18d3a81f0173527e8ebe051e7ea93a24-chunk-001"
+    ],
+    "count": 1,
+    "create_time": 1795907278,
+    "update_time": 1795907278,
+    "_id": "Brigadeiro"
+  },
+  "Sobremesas": {
+    "chunk_ids": [
+      "doc-18d3a81f0173527e8ebe051e7ea93a24-chunk-002"
+    ],
+    "count": 1,
+    "create_time": 1795907278,
+    "update_time": 1795907278,
+    "_id": "Sobremesas"
+  },
+  "Leite condensado": {
+    "chunk_ids": [
+      "doc-18d3a81f0173527e8ebe051e7ea93a24-chunk-002"
+    ],
+    "count": 1,
+    "create_time": 1795907278,
+    "update_time": 1795907278,
+    "_id": "Leite condensado"
+  },
+  "Chocolate em pó": {
+    "chunk_ids": [
+      "doc-18d3a81f0173527e8ebe051e7ea93a24-chunk-002"
+    ],
+    "count": 1,
+    "create_time": 1795907278,
+    "update_time": 1795907278,
+    "_id": "Chocolate em pó"
+  },
+  "Manteiga": {
+    "chunk_ids": [
+      "doc-18d3a81f0173527e8ebe051e7ea93a24-chunk-002"
+    ],
+    "count": 1,
+    "create_time": 1795907278,
+    "update_time": 1795907278,
+    "_id": "Manteiga"
+  },
+  "Granulado": {
+    "chunk_ids": [
+      "doc-18d3a81f0173527e8ebe051e7ea93a24-chunk-002"
+    ],
+    "count": 1,
+    "create_time": 1795907278,
+    "update_time": 1795907278,
+    "_id": "Granulado"
+  },
+  "Suco concentrado de maracujá sem açúcar": {
+    "chunk_ids": [
+      "doc-18d3a81f0173527e8ebe051e7ea93a24-chunk-002"
+    ],
+    "count": 1,
+    "create_time": 1795907278,
+    "update_time": 1795907278,
+    "_id": "Suco concentrado de maracujá sem açúcar"
+  },
+  "Creme de leite": {
+    "chunk_ids": [
+      "doc-18d3a81f0173527e8ebe051e7ea93a24-chunk-002"
+    ],
+    "count": 1,
+    "create_time": 1795907278,
+    "update_time": 1795907278,
+    "_id": "Creme de leite"
+  },
+  "Mousse de maracujá": {
+    "chunk_ids": [
+      "doc-18d3a81f0173527e8ebe051e7ea93a24-chunk-002",
+      "doc-18d3a81f0173527e8ebe051e7ea93a24-chunk-003"
+    ],
+    "count": 2,
+    "create_time": 1795907278,
+    "update_time": 1795907278,
+    "_id": "Mousse de maracujá"
+  },
+  "liquidificador": {
+    "chunk_ids": [
+      "doc-18d3a81f0173527e8ebe051e7ea93a24-chunk-003"
+    ],
+    "count": 1,
+    "create_time": 1795907278,
+    "update_time": 1795907278,
+    "_id": "liquidificador"
+  }
+}

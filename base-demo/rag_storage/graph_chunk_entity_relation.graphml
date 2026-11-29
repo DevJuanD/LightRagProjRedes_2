@@ -1,0 +1,385 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d13" for="edge" attr.name="truncate" attr.type="string"/>
+<key id="d12" for="edge" attr.name="created_at" attr.type="long"/>
+<key id="d11" for="edge" attr.name="file_path" attr.type="string"/>
+<key id="d10" for="edge" attr.name="source_id" attr.type="string"/>
+<key id="d9" for="edge" attr.name="keywords" attr.type="string"/>
+<key id="d8" for="edge" attr.name="description" attr.type="string"/>
+<key id="d7" for="edge" attr.name="weight" attr.type="double"/>
+<key id="d6" for="node" attr.name="truncate" attr.type="string"/>
+<key id="d5" for="node" attr.name="created_at" attr.type="long"/>
+<key id="d4" for="node" attr.name="file_path" attr.type="string"/>
+<key id="d3" for="node" attr.name="source_id" attr.type="string"/>
+<key id="d2" for="node" attr.name="description" attr.type="string"/>
+<key id="d1" for="node" attr.name="entity_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="entity_id" attr.type="string"/>
+<graph edgedefault="undirected"><node id="RECEITA 02">
+  <data key="d0">RECEITA 02</data>
+  <data key="d1">content</data>
+  <data key="d2">A recipe for banana pancakes</data>
+  <data key="d3">doc-18d3a81f0173527e8ebe051e7ea93a24-chunk-000</data>
+  <data key="d4">5_Receitas_Simples_LightRAG.txt</data>
+  <data key="d5">1795907278</data>
+  <data key="d6"></data>
+</node>
+<node id="RECEITA 17">
+  <data key="d0">RECEITA 17</data>
+  <data key="d1">content</data>
+  <data key="d2">A recipe for baked rustic potato</data>
+  <data key="d3">doc-18d3a81f0173527e8ebe051e7ea93a24-chunk-000</data>
+  <data key="d4">5_Receitas_Simples_LightRAG.txt</data>
+  <data key="d5">1795907278</data>
+  <data key="d6"></data>
+</node>
+<node id="Batumax">
+  <data key="d0">Batumax</data>
+  <data key="d1">artifact</data>
+  <data key="d2">Assadura de batata</data>
+  <data key="d3">doc-18d3a81f0173527e8ebe051e7ea93a24-chunk-001</data>
+  <data key="d4">5_Receitas_Simples_LightRAG.txt</data>
+  <data key="d5">1795907278</data>
+  <data key="d6"></data>
+</node>
+<node id="Cenoura">
+  <data key="d0">Cenoura</data>
+  <data key="d1">naturalobject</data>
+  <data key="d2">Cenoura</data>
+  <data key="d3">doc-18d3a81f0173527e8ebe051e7ea93a24-chunk-001</data>
+  <data key="d4">5_Receitas_Simples_LightRAG.txt</data>
+  <data key="d5">1795907278</data>
+  <data key="d6"></data>
+</node>
+<node id="Azeite">
+  <data key="d0">Azeite</data>
+  <data key="d1">artifact</data>
+  <data key="d2">Óleo</data>
+  <data key="d3">doc-18d3a81f0173527e8ebe051e7ea93a24-chunk-001</data>
+  <data key="d4">5_Receitas_Simples_LightRAG.txt</data>
+  <data key="d5">1795907278</data>
+  <data key="d6"></data>
+</node>
+<node id="Açúcar">
+  <data key="d0">Açúcar</data>
+  <data key="d1">data</data>
+  <data key="d2">Ingredientes de Bolo de cenoura</data>
+  <data key="d3">doc-18d3a81f0173527e8ebe051e7ea93a24-chunk-001</data>
+  <data key="d4">5_Receitas_Simples_LightRAG.txt</data>
+  <data key="d5">1795907278</data>
+  <data key="d6"></data>
+</node>
+<node id="Bolo de cenoura">
+  <data key="d0">Bolo de cenoura</data>
+  <data key="d1">content</data>
+  <data key="d2">Bolo de cenoura</data>
+  <data key="d3">doc-18d3a81f0173527e8ebe051e7ea93a24-chunk-001</data>
+  <data key="d4">5_Receitas_Simples_LightRAG.txt</data>
+  <data key="d5">1795907278</data>
+  <data key="d6"></data>
+</node>
+<node id="Bolos">
+  <data key="d0">Bolos</data>
+  <data key="d1">concept</data>
+  <data key="d2">Bolos, Doces e Sobremesas&lt;SEP&gt;Cookbook recipe|</data>
+  <data key="d3">doc-18d3a81f0173527e8ebe051e7ea93a24-chunk-001&lt;SEP&gt;doc-18d3a81f0173527e8ebe051e7ea93a24-chunk-002</data>
+  <data key="d4">5_Receitas_Simples_LightRAG.txt</data>
+  <data key="d5">1795907278</data>
+  <data key="d6"></data>
+</node>
+<node id="Doces e Sobremesas">
+  <data key="d0">Doces e Sobremesas</data>
+  <data key="d1">concept</data>
+  <data key="d2">Bolos, Doces e Sobremesas</data>
+  <data key="d3">doc-18d3a81f0173527e8ebe051e7ea93a24-chunk-001</data>
+  <data key="d4">5_Receitas_Simples_LightRAG.txt</data>
+  <data key="d5">1795907278</data>
+  <data key="d6"></data>
+</node>
+<node id="Ovos">
+  <data key="d0">Ovos</data>
+  <data key="d1">concept</data>
+  <data key="d2">Ovos</data>
+  <data key="d3">doc-18d3a81f0173527e8ebe051e7ea93a24-chunk-001</data>
+  <data key="d4">5_Receitas_Simples_LightRAG.txt</data>
+  <data key="d5">1795907278</data>
+  <data key="d6"></data>
+</node>
+<node id="Óleo">
+  <data key="d0">Óleo</data>
+  <data key="d1">artifact</data>
+  <data key="d2">Óleo</data>
+  <data key="d3">doc-18d3a81f0173527e8ebe051e7ea93a24-chunk-001</data>
+  <data key="d4">5_Receitas_Simples_LightRAG.txt</data>
+  <data key="d5">1795907278</data>
+  <data key="d6"></data>
+</node>
+<node id="Sal">
+  <data key="d0">Sal</data>
+  <data key="d1">concept</data>
+  <data key="d2">Sal</data>
+  <data key="d3">doc-18d3a81f0173527e8ebe051e7ea93a24-chunk-001</data>
+  <data key="d4">5_Receitas_Simples_LightRAG.txt</data>
+  <data key="d5">1795907278</data>
+  <data key="d6"></data>
+</node>
+<node id="Farinha de Trigo">
+  <data key="d0">Farinha de Trigo</data>
+  <data key="d1">artifact</data>
+  <data key="d2">Farinha</data>
+  <data key="d3">doc-18d3a81f0173527e8ebe051e7ea93a24-chunk-001</data>
+  <data key="d4">5_Receitas_Simples_LightRAG.txt</data>
+  <data key="d5">1795907278</data>
+  <data key="d6"></data>
+</node>
+<node id="Fermento químico">
+  <data key="d0">Fermento químico</data>
+  <data key="d1">concept</data>
+  <data key="d2">Fermento</data>
+  <data key="d3">doc-18d3a81f0173527e8ebe051e7ea93a24-chunk-001</data>
+  <data key="d4">5_Receitas_Simples_LightRAG.txt</data>
+  <data key="d5">1795907278</data>
+  <data key="d6"></data>
+</node>
+<node id="Forma">
+  <data key="d0">Forma</data>
+  <data key="d1">artifact</data>
+  <data key="d2">Forma</data>
+  <data key="d3">doc-18d3a81f0173527e8ebe051e7ea93a24-chunk-001</data>
+  <data key="d4">5_Receitas_Simples_LightRAG.txt</data>
+  <data key="d5">1795907278</data>
+  <data key="d6"></data>
+</node>
+<node id="Brigadeiro">
+  <data key="d0">Brigadeiro</data>
+  <data key="d1">content</data>
+  <data key="d2">Brigadeiro tradicional</data>
+  <data key="d3">doc-18d3a81f0173527e8ebe051e7ea93a24-chunk-001</data>
+  <data key="d4">5_Receitas_Simples_LightRAG.txt</data>
+  <data key="d5">1795907278</data>
+  <data key="d6"></data>
+</node>
+<node id="Sobremesas">
+  <data key="d0">Sobremesas</data>
+  <data key="d1">content</data>
+  <data key="d2">Cookbook recipe|</data>
+  <data key="d3">doc-18d3a81f0173527e8ebe051e7ea93a24-chunk-002</data>
+  <data key="d4">5_Receitas_Simples_LightRAG.txt</data>
+  <data key="d5">1795907278</data>
+  <data key="d6"></data>
+</node>
+<node id="Leite condensado">
+  <data key="d0">Leite condensado</data>
+  <data key="d1">data</data>
+  <data key="d2">Ingredients|&lt;SEP&gt;Recipe|</data>
+  <data key="d3">doc-18d3a81f0173527e8ebe051e7ea93a24-chunk-002</data>
+  <data key="d4">5_Receitas_Simples_LightRAG.txt</data>
+  <data key="d5">1795907278</data>
+  <data key="d6"></data>
+</node>
+<node id="Chocolate em pó">
+  <data key="d0">Chocolate em pó</data>
+  <data key="d1">data</data>
+  <data key="d2">Ingredients|&lt;SEP&gt;Recipe|</data>
+  <data key="d3">doc-18d3a81f0173527e8ebe051e7ea93a24-chunk-002</data>
+  <data key="d4">5_Receitas_Simples_LightRAG.txt</data>
+  <data key="d5">1795907278</data>
+  <data key="d6"></data>
+</node>
+<node id="Manteiga">
+  <data key="d0">Manteiga</data>
+  <data key="d1">data</data>
+  <data key="d2">Ingredients|&lt;SEP&gt;Recipe|</data>
+  <data key="d3">doc-18d3a81f0173527e8ebe051e7ea93a24-chunk-002</data>
+  <data key="d4">5_Receitas_Simples_LightRAG.txt</data>
+  <data key="d5">1795907278</data>
+  <data key="d6"></data>
+</node>
+<node id="Granulado">
+  <data key="d0">Granulado</data>
+  <data key="d1">data</data>
+  <data key="d2">Ingredients|&lt;SEP&gt;Recipe|</data>
+  <data key="d3">doc-18d3a81f0173527e8ebe051e7ea93a24-chunk-002</data>
+  <data key="d4">5_Receitas_Simples_LightRAG.txt</data>
+  <data key="d5">1795907278</data>
+  <data key="d6"></data>
+</node>
+<node id="Suco concentrado de maracujá sem açúcar">
+  <data key="d0">Suco concentrado de maracujá sem açúcar</data>
+  <data key="d1">data</data>
+  <data key="d2">Ingredients|</data>
+  <data key="d3">doc-18d3a81f0173527e8ebe051e7ea93a24-chunk-002</data>
+  <data key="d4">5_Receitas_Simples_LightRAG.txt</data>
+  <data key="d5">1795907278</data>
+  <data key="d6"></data>
+</node>
+<node id="Creme de leite">
+  <data key="d0">Creme de leite</data>
+  <data key="d1">data</data>
+  <data key="d2">Ingredients|</data>
+  <data key="d3">doc-18d3a81f0173527e8ebe051e7ea93a24-chunk-002</data>
+  <data key="d4">5_Receitas_Simples_LightRAG.txt</data>
+  <data key="d5">1795907278</data>
+  <data key="d6"></data>
+</node>
+<node id="Mousse de maracujá">
+  <data key="d0">Mousse de maracujá</data>
+  <data key="d1">content</data>
+  <data key="d2">Recipe|&lt;SEP&gt;A dessert recipe</data>
+  <data key="d3">doc-18d3a81f0173527e8ebe051e7ea93a24-chunk-002&lt;SEP&gt;doc-18d3a81f0173527e8ebe051e7ea93a24-chunk-003</data>
+  <data key="d4">5_Receitas_Simples_LightRAG.txt</data>
+  <data key="d5">1795907278</data>
+  <data key="d6"></data>
+</node>
+<node id="liquidificador">
+  <data key="d0">liquidificador</data>
+  <data key="d1">method</data>
+  <data key="d2">A blender</data>
+  <data key="d3">doc-18d3a81f0173527e8ebe051e7ea93a24-chunk-003</data>
+  <data key="d4">5_Receitas_Simples_LightRAG.txt</data>
+  <data key="d5">1795907278</data>
+  <data key="d6"></data>
+</node>
+<edge source="Batumax" target="Cenoura">
+  <data key="d7">1.0</data>
+  <data key="d8">Mistura de ingredientes&lt;SEP&gt;Receita&lt;SEP&gt;Assado</data>
+  <data key="d9">asada,misto,receita</data>
+  <data key="d10">doc-18d3a81f0173527e8ebe051e7ea93a24-chunk-001</data>
+  <data key="d11">5_Receitas_Simples_LightRAG.txt</data>
+  <data key="d12">1795907278</data>
+  <data key="d13"></data>
+</edge>
+<edge source="Batumax" target="Azeite">
+  <data key="d7">1.0</data>
+  <data key="d8">Adicionado</data>
+  <data key="d9">uso</data>
+  <data key="d10">doc-18d3a81f0173527e8ebe051e7ea93a24-chunk-001</data>
+  <data key="d11">5_Receitas_Simples_LightRAG.txt</data>
+  <data key="d12">1795907278</data>
+  <data key="d13"></data>
+</edge>
+<edge source="Batumax" target="Açúcar">
+  <data key="d7">1.0</data>
+  <data key="d8">Adicionado</data>
+  <data key="d9">uso</data>
+  <data key="d10">doc-18d3a81f0173527e8ebe051e7ea93a24-chunk-001</data>
+  <data key="d11">5_Receitas_Simples_LightRAG.txt</data>
+  <data key="d12">1795907278</data>
+  <data key="d13"></data>
+</edge>
+<edge source="Batumax" target="Ovos">
+  <data key="d7">1.0</data>
+  <data key="d8">Adicionado</data>
+  <data key="d9">uso</data>
+  <data key="d10">doc-18d3a81f0173527e8ebe051e7ea93a24-chunk-001</data>
+  <data key="d11">5_Receitas_Simples_LightRAG.txt</data>
+  <data key="d12">1795907278</data>
+  <data key="d13"></data>
+</edge>
+<edge source="Batumax" target="Óleo">
+  <data key="d7">1.0</data>
+  <data key="d8">Adicionado</data>
+  <data key="d9">uso</data>
+  <data key="d10">doc-18d3a81f0173527e8ebe051e7ea93a24-chunk-001</data>
+  <data key="d11">5_Receitas_Simples_LightRAG.txt</data>
+  <data key="d12">1795907278</data>
+  <data key="d13"></data>
+</edge>
+<edge source="Batumax" target="Sal">
+  <data key="d7">1.0</data>
+  <data key="d8">Adicionado</data>
+  <data key="d9">uso</data>
+  <data key="d10">doc-18d3a81f0173527e8ebe051e7ea93a24-chunk-001</data>
+  <data key="d11">5_Receitas_Simples_LightRAG.txt</data>
+  <data key="d12">1795907278</data>
+  <data key="d13"></data>
+</edge>
+<edge source="Batumax" target="Farinha de Trigo">
+  <data key="d7">1.0</data>
+  <data key="d8">Adicionado</data>
+  <data key="d9">uso</data>
+  <data key="d10">doc-18d3a81f0173527e8ebe051e7ea93a24-chunk-001</data>
+  <data key="d11">5_Receitas_Simples_LightRAG.txt</data>
+  <data key="d12">1795907278</data>
+  <data key="d13"></data>
+</edge>
+<edge source="Batumax" target="Fermento químico">
+  <data key="d7">1.0</data>
+  <data key="d8">Adicionado</data>
+  <data key="d9">uso</data>
+  <data key="d10">doc-18d3a81f0173527e8ebe051e7ea93a24-chunk-001</data>
+  <data key="d11">5_Receitas_Simples_LightRAG.txt</data>
+  <data key="d12">1795907278</data>
+  <data key="d13"></data>
+</edge>
+<edge source="Batumax" target="Forma">
+  <data key="d7">1.0</data>
+  <data key="d8">Adicionado</data>
+  <data key="d9">uso</data>
+  <data key="d10">doc-18d3a81f0173527e8ebe051e7ea93a24-chunk-001</data>
+  <data key="d11">5_Receitas_Simples_LightRAG.txt</data>
+  <data key="d12">1795907278</data>
+  <data key="d13"></data>
+</edge>
+<edge source="Batumax" target="Doces e Sobremesas">
+  <data key="d7">1.0</data>
+  <data key="d8">Categoria</data>
+  <data key="d9">categoria</data>
+  <data key="d10">doc-18d3a81f0173527e8ebe051e7ea93a24-chunk-001</data>
+  <data key="d11">5_Receitas_Simples_LightRAG.txt</data>
+  <data key="d12">1795907278</data>
+  <data key="d13"></data>
+</edge>
+<edge source="Batumax" target="Bolos">
+  <data key="d7">1.0</data>
+  <data key="d8">Categoria</data>
+  <data key="d9">categoria</data>
+  <data key="d10">doc-18d3a81f0173527e8ebe051e7ea93a24-chunk-001</data>
+  <data key="d11">5_Receitas_Simples_LightRAG.txt</data>
+  <data key="d12">1795907278</data>
+  <data key="d13"></data>
+</edge>
+<edge source="Cenoura" target="Brigadeiro">
+  <data key="d7">1.0</data>
+  <data key="d8">Receita</data>
+  <data key="d9">receita</data>
+  <data key="d10">doc-18d3a81f0173527e8ebe051e7ea93a24-chunk-001</data>
+  <data key="d11">5_Receitas_Simples_LightRAG.txt</data>
+  <data key="d12">1795907278</data>
+  <data key="d13"></data>
+</edge>
+<edge source="Cenoura" target="Bolos">
+  <data key="d7">1.0</data>
+  <data key="d8">Ingredientes</data>
+  <data key="d9">ingredientes</data>
+  <data key="d10">doc-18d3a81f0173527e8ebe051e7ea93a24-chunk-001</data>
+  <data key="d11">5_Receitas_Simples_LightRAG.txt</data>
+  <data key="d12">1795907278</data>
+  <data key="d13"></data>
+</edge>
+<edge source="Bolos" target="Mousse de maracujá">
+  <data key="d7">1.0</data>
+  <data key="d8">Category|&lt;SEP&gt;Recipe|</data>
+  <data key="d9">be based on,in cookbook</data>
+  <data key="d10">doc-18d3a81f0173527e8ebe051e7ea93a24-chunk-002</data>
+  <data key="d11">5_Receitas_Simples_LightRAG.txt</data>
+  <data key="d12">1795907278</data>
+  <data key="d13"></data>
+</edge>
+<edge source="Bolos" target="Sobremesas">
+  <data key="d7">1.0</data>
+  <data key="d8">Category|</data>
+  <data key="d9">in cookbook</data>
+  <data key="d10">doc-18d3a81f0173527e8ebe051e7ea93a24-chunk-002</data>
+  <data key="d11">5_Receitas_Simples_LightRAG.txt</data>
+  <data key="d12">1795907278</data>
+  <data key="d13"></data>
+</edge>
+<edge source="Sobremesas" target="Mousse de maracujá">
+  <data key="d7">1.0</data>
+  <data key="d8">Category|&lt;SEP&gt;Recipe|</data>
+  <data key="d9">be based on,in cookbook</data>
+  <data key="d10">doc-18d3a81f0173527e8ebe051e7ea93a24-chunk-002</data>
+  <data key="d11">5_Receitas_Simples_LightRAG.txt</data>
+  <data key="d12">1795907278</data>
+  <data key="d13"></data>
+</edge>
+</graph></graphml>

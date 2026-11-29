@@ -1,0 +1,21 @@
+{
+  "doc-18d3a81f0173527e8ebe051e7ea93a24": {
+    "content": "RECEITA 02 - Panqueca de banana\nCategoria: Café Da Manhã e Lanches\nTempo de preparo: 15 minutos\nRendimento: 2 porções\nIngredientes de Panqueca de banana:\n- 1 banana madura\n- 2 ovos\n- 3 colheres (sopa) de aveia\n- 1/2 colher (chá) de canela\nModo de preparo de Panqueca de banana:\nAmasse a banana, misture os demais ingredientes e faça pequenas panquecas em frigideira antiaderente. Doure dos dois lados.\n\nRECEITA 17 - Batata rústica assada\nCategoria: Arroz, Massas e Acompanhamentos\nTempo de preparo: 45 minutos\nRendimento: 4 porções\nIngredientes de Batata rústica assada:\n- 600 g de batatas\n- 2 colheres (sopa) de azeite\n- 1 colher (chá) de alecrim\n- 1/2 colher (chá) de sal\nModo de preparo de Batata rústica assada:\nLave as batatas e corte em gomos. Misture com azeite, alecrim e sal. Asse a 200 °C por cerca de 35 minutos, virando na metade do tempo.\n\nRECEITA 41 - Bolo de cenoura\nCategoria: Bolos, Doces e Sobremesas\nTempo de preparo: 50 minutos\nRendimento: 10 fatias\nIngredientes de Bolo de cenoura:\n- 250 g de cenoura\n- 3 ovos\n- 1/2 xícara de óleo\n- 1 e 1/2 xícara de açúcar\n- 2 xícaras de farinha de trigo\n- 1 colher (sopa) de fermento químico\nModo de preparo de Bolo de cenoura:\nBata cenoura, ovos, óleo e açúcar. Misture com farinha e fermento. Despeje em forma untada e asse a 180 °C por cerca de 35 minutos, até o palito sair limpo.\n\nRECEITA 44 - Brigadeiro tradicional\nCategoria: Bolos, Doces e Sobremesas\nTempo de preparo: 25 minutos\nRendimento: 20 unidades\nIngredientes de Brigadeiro tradicional:\n- 395 g de leite condensado\n- 3 colheres (sopa) de chocolate em pó\n- 1 colher (sopa) de manteiga\n- 100 g de granulado\nModo de preparo de Brigadeiro tradicional:\nMisture leite condensado, chocolate e manteiga em uma panela. Mexa em fogo baixo até desgrudar do fundo. Deixe esfriar, enrole e passe no granulado.\n\nRECEITA 46 - Mousse de maracujá\nCategoria: Bolos, Doces e Sobremesas\nTempo de preparo: 10 minutos + 3 horas de geladeira\nRendimento: 6 porções\nIngredientes de Mousse de maracujá:\n- 395 g de leite condensado\n- 200 g de creme de leite\n- 150 ml de suco concentrado de maracujá sem açúcar\nModo de preparo de Mousse de maracujá:\nBata os três ingredientes no liquidificador por 2 minutos. Distribua em taças e leve à geladeira por pelo menos 3 horas antes de servir.\n",
+    "file_path": "5_Receitas_Simples_LightRAG.txt",
+    "parse_format": "raw",
+    "parse_engine": "legacy",
+    "process_options": "F",
+    "chunk_options": {
+      "chunk_token_size": 256,
+      "fixed_token": {
+        "split_by_character": null,
+        "split_by_character_only": false,
+        "chunk_overlap_token_size": 32
+      }
+    },
+    "create_time": 1795906687,
+    "update_time": 1795906687,
+    "_id": "doc-18d3a81f0173527e8ebe051e7ea93a24",
+    "content_hash": "67ccccceca9a1f985f065fe20c8fa1c9"
+  }
+}

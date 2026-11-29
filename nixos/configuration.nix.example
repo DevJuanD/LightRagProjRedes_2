@@ -1,0 +1,9 @@
+# Fragmento para mesclar na configuracao existente, NAO substitua o arquivo inteiro.
+# Adicione seu usuario ao grupo docker somente se confiar nele: equivale a root.
+{ ... }:
+{
+  virtualisation.docker.enable = true;
+  # Opcional para operar via SSH:
+  # services.openssh.enable = true;
+  # users.users.SEUNOME.extraGroups = [ "docker" ];
+}

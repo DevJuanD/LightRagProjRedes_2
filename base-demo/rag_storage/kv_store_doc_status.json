@@ -1,0 +1,45 @@
+{
+  "doc-18d3a81f0173527e8ebe051e7ea93a24": {
+    "status": "processed",
+    "content_summary": "RECEITA 02 - Panqueca de banana\nCategoria: Café Da Manhã e Lanches\nTempo de preparo: 15 minutos\nRendimento: 2 porções\nIngredientes de Panqueca de banana:\n- 1 banana madura\n- 2 ovos\n- 3 colheres (sopa) de aveia\n- 1/2 colher (chá) de canela\nModo de pre...",
+    "content_length": 2281,
+    "created_at": "2026-11-28T22:58:07.741281+00:00",
+    "updated_at": "2026-11-28T23:08:03.770545+00:00",
+    "file_path": "5_Receitas_Simples_LightRAG.txt",
+    "track_id": "upload_20261128_225807_e350ea1e",
+    "content_hash": "67ccccceca9a1f985f065fe20c8fa1c9",
+    "metadata": {
+      "process_options": "F",
+      "source_file": "5_Receitas_Simples_LightRAG.txt",
+      "parse_start_time": 1795906687,
+      "parse_end_time": 1795906687,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1795906687,
+      "analyzing_stage_skipped": true,
+      "kg_write_state": "graph_mutation_started",
+      "process_start_time": 1795906687,
+      "process_end_time": 1795907283,
+      "chunk_method": "fixed_token",
+      "chunk_opts": "size=256, split_only=False, overlap=32",
+      "llm_truncation": {
+        "events": 2,
+        "affected": 1,
+        "stages": {
+          "initial": 1,
+          "gleaning": 1
+        },
+        "samples": [
+          "doc-18d3a81f0173527e8ebe051e7ea93a24-chunk-001"
+        ]
+      }
+    },
+    "chunks_count": 4,
+    "chunks_list": [
+      "doc-18d3a81f0173527e8ebe051e7ea93a24-chunk-000",
+      "doc-18d3a81f0173527e8ebe051e7ea93a24-chunk-001",
+      "doc-18d3a81f0173527e8ebe051e7ea93a24-chunk-002",
+      "doc-18d3a81f0173527e8ebe051e7ea93a24-chunk-003"
+    ]
+  }
+}

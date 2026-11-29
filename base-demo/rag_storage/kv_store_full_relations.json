@@ -1,0 +1,74 @@
+{
+  "doc-18d3a81f0173527e8ebe051e7ea93a24": {
+    "relation_pairs": [
+      [
+        "Azeite",
+        "Batumax"
+      ],
+      [
+        "Açúcar",
+        "Batumax"
+      ],
+      [
+        "Batumax",
+        "Bolos"
+      ],
+      [
+        "Batumax",
+        "Cenoura"
+      ],
+      [
+        "Batumax",
+        "Doces e Sobremesas"
+      ],
+      [
+        "Batumax",
+        "Farinha de Trigo"
+      ],
+      [
+        "Batumax",
+        "Fermento químico"
+      ],
+      [
+        "Batumax",
+        "Forma"
+      ],
+      [
+        "Batumax",
+        "Ovos"
+      ],
+      [
+        "Batumax",
+        "Sal"
+      ],
+      [
+        "Batumax",
+        "Óleo"
+      ],
+      [
+        "Bolos",
+        "Cenoura"
+      ],
+      [
+        "Bolos",
+        "Mousse de maracujá"
+      ],
+      [
+        "Bolos",
+        "Sobremesas"
+      ],
+      [
+        "Brigadeiro",
+        "Cenoura"
+      ],
+      [
+        "Mousse de maracujá",
+        "Sobremesas"
+      ]
+    ],
+    "count": 16,
+    "create_time": 1795907278,
+    "update_time": 1795907278,
+    "_id": "doc-18d3a81f0173527e8ebe051e7ea93a24"
+  }
+}
