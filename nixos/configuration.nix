@@ -1,36 +1,40 @@
-# Edit this configuration file to define what should be installed on
-# your system. Help is available in the configuration.nix(5) man page, on
-# https://search.nixos.org/options and in the NixOS manual (`nixos-help`).
+# Configuracao declarativa do NixOS: define o sistema instalado nesta VM.
+# Aplique alteracoes com `sudo nixos-rebuild switch`.
 
 { config, pkgs, ... }:
 
 {
   imports =
-    [ # Include the results of the hardware scan.
+    [ # Importa configuracoes detectadas para o hardware desta maquina virtual.
       ./hardware-configuration.nix
     ];
 
-  # Use the GRUB 2 boot loader.
+  # Habilita o GRUB como carregador do sistema.
   boot.loader.grub.enable = true;
+  # Disco virtual onde o GRUB sera instalado; confirme que a VM usa /dev/sda.
   boot.loader.grub.device = "/dev/sda";
+  # Permite ao GRUB procurar outros sistemas operacionais instalados.
   boot.loader.grub.useOSProber = true;
 
-  networking.hostName = "nixos"; # Define your hostname.
-  # networking.wireless.enable = true;  # Enables wireless support via wpa_supplicant.
+  # Nome que identifica esta maquina na rede.
+  networking.hostName = "nixos";
+  # Habilitaria Wi-Fi via wpa_supplicant; normalmente nao e necessario em uma VM.
+  # networking.wireless.enable = true;
 
-  # Configure network proxy if necessary
+  # Proxy de rede, caso a conexao exija um. Estas opcoes estao desativadas.
   # networking.proxy.default = "http://user:password@proxy:port/";
   # networking.proxy.noProxy = "127.0.0.1,localhost,internal.domain";
 
-  # Enable networking
+  # Gerencia conexoes de rede por meio do NetworkManager.
   networking.networkmanager.enable = true;
 
-  # Set your time zone.
+  # Fuso horario usado pelo sistema.
   time.timeZone = "America/Araguaina";
 
-  # Select internationalisation properties.
+  # Localidade principal, usada como padrao para programas e mensagens.
   i18n.defaultLocale = "en_US.UTF-8";
 
+  # Localidades usadas para formatos regionais em portugues do Brasil.
   i18n.extraLocaleSettings = {
     LC_ADDRESS = "pt_BR.UTF-8";
     LC_IDENTIFICATION = "pt_BR.UTF-8";
@@ -43,105 +47,93 @@
     LC_TIME = "pt_BR.UTF-8";
   };
 
-  # Enable the X11 windowing system.
-  # You can disable this if you're only using the Wayland session.
+  # Habilita o servidor grafico X11.
   services.xserver.enable = true;
 
-  # Enable the KDE Plasma Desktop Environment.
+  # Habilita SDDM como tela de login grafica.
   services.displayManager.sddm.enable = true;
+  # Instala e habilita o ambiente grafico KDE Plasma 6.
   services.desktopManager.plasma6.enable = true;
 
-  # Configure keymap in X11
+  # Configura o teclado do X11 para o layout US, sem variante adicional.
   services.xserver.xkb = {
     layout = "us";
     variant = "";
   };
 
-  # Enable CUPS to print documents.
+  # Habilita o servico CUPS para impressao.
   services.printing.enable = true;
 
-  # Enable sound with pipewire.
+  # Desativa o PulseAudio separado; PipeWire fornece os servicos de audio.
   services.pulseaudio.enable = false;
+  # Habilita rtkit para gerenciar prioridade de audio em tempo real.
   security.rtkit.enable = true;
+  # Habilita PipeWire e suas interfaces de audio ALSA e PulseAudio.
   services.pipewire = {
     enable = true;
     alsa.enable = true;
     alsa.support32Bit = true;
     pulse.enable = true;
-    # If you want to use JACK applications, uncomment this
+    # Descomente para habilitar suporte a aplicacoes que usam JACK.
     # jack.enable = true;
   };
 
-  # Enable touchpad support (enabled default in most desktopManager).
+  # Suporte a touchpad, normalmente habilitado pelo ambiente grafico.
   # services.libinput.enable = true;
 
-  # Define a user account. Don't forget to set a password with ‘passwd’.
+  # Cria a conta normal "paulo"; defina a senha com `passwd paulo`.
   users.users."paulo" = {
     isNormalUser = true;
     description = "Paulo";
+    # networkmanager gerencia a rede; wheel permite usar sudo; docker controla
+    # containers e concede privilegios equivalentes aos de root.
     extraGroups = [ "networkmanager" "wheel" "docker"];
+    # Pacotes instalados especificamente para este usuario.
     packages = with pkgs; [
       kdePackages.kate
-    #  thunderbird
+      # thunderbird
     ];
   };
 
-  # Install firefox.
+  # Habilita e instala o navegador Firefox.
   programs.firefox.enable = true;
 
-  # List packages installed in system profile.
-  # You can use https://search.nixos.org/ to find more packages (and options).
+  # Pacotes disponiveis globalmente para todos os usuarios.
+  # Consulte search.nixos.org para pesquisar pacotes e opcoes do NixOS.
   
+  # Habilita e inicia o daemon Docker para executar containers.
   virtualisation.docker.enable = true;
 
+  # Ferramentas instaladas globalmente no sistema.
   environment.systemPackages = with pkgs; [
-     git
-     curl
-     wget
-     docker-compose
+    git           # Baixa e gerencia codigo-fonte.
+    curl          # Faz requisicoes HTTP e transfere dados via terminal.
+    wget          # Baixa arquivos da internet pelo terminal.
+    docker-compose # Ferramenta Compose usada para orquestrar containers.
   ];
 
-  # Some programs need SUID wrappers, can be configured further or are
-  # started in user sessions.
+  # Opcoes adicionais de programas; permanecem desativadas.
   # programs.mtr.enable = true;
   # programs.gnupg.agent = {
   #   enable = true;
   #   enableSSHSupport = true;
   # };
 
-  # List services that you want to enable:
-
-  # Enable the OpenSSH daemon.
+  # Habilitaria o servico SSH para conexoes remotas a esta VM.
   # services.openssh.enable = true;
 
-  # Open ports in the firewall.
+  # Exemplos de portas que poderiam ser liberadas no firewall.
   # networking.firewall.allowedTCPPorts = [ ... ];
   # networking.firewall.allowedUDPPorts = [ ... ];
-  # Or disable the firewall altogether.
+  # Desativar o firewall inteiro nao e recomendado.
   # networking.firewall.enable = false;
 
-  # Copy the NixOS configuration file and link it from the resulting system
-  # (/run/current-system/configuration.nix). This is useful in case you
-  # accidentally delete configuration.nix.
+  # Poderia preservar uma copia da configuracao ativa em /run/current-system.
   # system.copySystemConfiguration = true;
 
-  # This option defines the first version of NixOS you have installed on this particular machine,
-  # and is used to maintain compatibility with application data (e.g. databases) created on older NixOS versions.
-  #
-  # Most users should NEVER change this value after the initial install, for any reason,
-  # even if you've upgraded your system to a new NixOS release.
-  #
-  # This value does NOT affect the Nixpkgs version your packages and OS are pulled from,
-  # so changing it will NOT upgrade your system - see https://nixos.org/manual/nixos/stable/#sec-upgrading for how
-  # to actually do that.
-  #
-  # This value being lower than the current NixOS release does NOT mean your system is
-  # out of date, out of support, or vulnerable.
-  #
-  # Do NOT change this value unless you have manually inspected all the changes it would make to your configuration,
-  # and migrated your data accordingly.
-  #
-  # For more information, see `man configuration.nix` or https://nixos.org/manual/nixos/stable/options#opt-system.stateVersion .
-  system.stateVersion = "26.05"; # Did you read the comment?
+  # Mantem valores padrao compativeis com a versao em que o NixOS foi instalado.
+  # Nao atualiza o sistema nem escolhe a versao dos pacotes; evite altera-lo.
+  system.stateVersion = "26.05";
+  # Habilita os comandos modernos do Nix e o suporte experimental a flakes.
   nix.settings.experimental-features = ["nix-command" "flakes"];
 }
